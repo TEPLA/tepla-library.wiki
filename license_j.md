@@ -1,0 +1,49 @@
+
+![](img/tepla002.png tepla002.png)
+  
+ -------------------------------
+| [Top](Home_j) | [TEPLAについて](about_j) | [ダウンロード](download_j) | [マニュアルなど](documents_j) | [インストール](install_j) |
+|:-----------|:-----------|:-----------|:-----------|:-----------|
+| [メーリングリスト](mailinglists_j) | [ベンチマーク](benchmark_j) | [License](license_j) | [Tips](tips_j) | [English](Home) |
+
+
+ライセンスについて
+==================
+
+TEPLAはオープンソースで提供されます。
+
+TEPLAは、修正BSDライセンス（三条項BSDライセンス）を基に特許についての事項を加えたものをライセンスとして、その下で提供されます。
+
+------------------------------------------------------------------------
+
+Copyright (c) 2013, Laboratory of Cryptography and Information Security,
+University of Tsukuba
+
+All rights reserved.
+
+Redistributions of source code must retain the above copyright notice,
+this list of conditions and the following disclaimer.
+
+Redistributions in binary form must reproduce the above copyright
+notice, this list of conditions and the following disclaimer in the
+documentation and/or other materials provided with the distribution.
+
+Neither the name of the Laboratory of Cryptography and Information
+Security, University of Tsukuba nor the names of its contributors may be
+used to endorse or promote products derived from this software without
+specific prior written permission.
+
+There is no guarantee that the algorithms used in the software are not
+covered by patent rights.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS
+IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED
+TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
