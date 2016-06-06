@@ -1,5 +1,5 @@
 
-![](img/tepla001.png)
+![](img/tepla002.png)
  
 
 | [Top](Home) | [About TEPLA](about) | [Download](https://github.com/TEPLA/tepla-library/releases) | [Documents](documents) | [Install](install) |
