@@ -21,10 +21,10 @@ Each value below is in msec.
 Pairings
 --------
 
-| Parameters on PBC Library | TEPLA |
+| Parameters on PBC Library |||||||| TEPLA |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-|a a1 d159 d201 d224 e f g149 | **BN254** |
-|2.2078 64.1451 4.8378 7.3075 9.0325 9.0840 25.3030 14.6299 | **6.3980** |
+|a | a1 | d159 | d201 | d224 | e | f | g149 | **BN254** |
+|2.2078 | 64.1451 | 4.8378 | 7.3075 | 9.0325 | 9.0840 | 25.3030 | 14.6299 | **6.3980** |
 
 
 Scalar Multiplication of Points on Elliptic Curves
