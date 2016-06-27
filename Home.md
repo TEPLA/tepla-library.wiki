@@ -1,4 +1,3 @@
-
 ![](img/tepla001.png)
  
 
